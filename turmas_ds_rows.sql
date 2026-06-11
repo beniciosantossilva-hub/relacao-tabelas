@@ -1,0 +1,1 @@
+INSERT INTO "public"."turmas_ds" ("id", "turmas") VALUES (1, 'DS1'), (2, 'DS2');

@@ -1,0 +1,1 @@
+INSERT INTO "public"."alunos_disciplinas" ("aluno_id", "disciplina_id", "prof_id") VALUES (1, 1, 1), (1, 3, 3), (2, 2, 2), (2, 1, 3), (3, 1, 1), (3, 2, 2), (3, 3, 3);

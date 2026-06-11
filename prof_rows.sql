@@ -1,0 +1,1 @@
+INSERT INTO "public"."prof" ("id", "professores") VALUES (1, 'Lucas'), (2, 'Gabriel'), (3, 'Luciano');

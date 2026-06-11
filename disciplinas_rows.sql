@@ -1,0 +1,1 @@
+INSERT INTO "public"."disciplinas" ("id", "matérias") VALUES (1, 'Banco de Ddos'), (2, 'Programação Back-end'), (3, 'Programação Front-end');
